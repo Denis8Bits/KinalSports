@@ -1,0 +1,32 @@
+# Node.js
+node_modules/
+.pnpm-store/
+
+# .NET
+**/bin/
+**/obj/
+**/*.user
+**/.vs/
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
